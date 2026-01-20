@@ -1,2 +1,3 @@
-# AI-Powered-Bank
-AI-Powered Bank is a full-featured digital banking system designed for modern finance applications. Built in Python, this console-based platform allows users to create accounts, manage deposits and withdrawals, transfer funds, and view transaction history and more features.
+# RiVa (AI-powered financial platform)
+
+RiVa is an AI-powered financial platform Built in Python that lets users send money, manage budgets, track expenses, and make smarter financial decisions with real-time insights and advanced security.
